@@ -93,7 +93,23 @@ export default function CreativePage() {
           </div>
         </div>
         <div id="reels-scroll" className="flex overflow-x-auto space-x-6 pb-8 snap-x snap-mandatory scrollbar-none max-w-6xl mx-auto">
-          {/* রিল ১ */}
+          {/* Reel 1: Dokan Loyalty Promo */}
+          <div className="min-w-[280px] w-[75vw] md:min-w-[320px] snap-center flex flex-col gap-3">
+             <h3 className="font-semibold text-lg text-primary">Dokan Loyalty App Promo</h3>
+             <div className="aspect-[9/16] w-full bg-card rounded-xl border border-border overflow-hidden shadow-lg">
+                <iframe
+                  className="w-full h-full"
+                  src="https://www.youtube.com/embed/Bp1jKbvTKuo"
+                  title="Dokan Loyalty App Promo"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+             </div>
+             <p className="text-sm text-muted-foreground leading-relaxed">
+               Produced a promotional reel for Dokan Loyalty, a marketing app service, using dynamic visual graphics to illustrate how businesses can turn everyday shoppers into loyal, returning customers.
+             </p>
+          </div>
+          {/* রিল 2 */}
           <div className="min-w-[280px] w-[75vw] md:min-w-[320px] snap-center flex flex-col gap-3">
              <h3 className="font-semibold text-lg text-primary">Real Madrid Acrylic Lamp</h3>
              <div className="aspect-[9/16] w-full bg-card rounded-xl border border-border overflow-hidden shadow-lg">
@@ -101,7 +117,7 @@ export default function CreativePage() {
              </div>
              <p className="text-sm text-muted-foreground leading-relaxed">Created a dynamic promotional short, capturing first impressions and highlighting the sleek design of the Real Madrid Acrylic Lamp.</p>
           </div>
-          {/* রিল ২ */}
+          {/* রিল 3 */}
           <div className="min-w-[280px] w-[75vw] md:min-w-[320px] snap-center flex flex-col gap-3">
              <h3 className="font-semibold text-lg text-primary">Vintage Earbud Promo</h3>
              <div className="aspect-[9/16] w-full bg-card rounded-xl border border-border overflow-hidden shadow-lg">
@@ -109,7 +125,7 @@ export default function CreativePage() {
              </div>
              <p className="text-sm text-muted-foreground leading-relaxed">Designed a visually aesthetic promo reel utilizing vintage audio elements to complement the earbud's unique retro styling.</p>
           </div>
-          {/* রিল ৩ */}
+          {/* রিল 4 */}
           <div className="min-w-[280px] w-[75vw] md:min-w-[320px] snap-center flex flex-col gap-3">
              <h3 className="font-semibold text-lg text-primary">Kids Smartwatch Overview</h3>
              <div className="aspect-[9/16] w-full bg-card rounded-xl border border-border overflow-hidden shadow-lg">
@@ -117,7 +133,7 @@ export default function CreativePage() {
              </div>
              <p className="text-sm text-muted-foreground leading-relaxed">Produced an engaging facecam-style reel outlining the safety features and benefits of a kids' smartwatch, tailored to appeal directly to parents.</p>
           </div>
-          {/* রিল ৪ */}
+          {/* রিল 5 */}
           <div className="min-w-[280px] w-[75vw] md:min-w-[320px] snap-center flex flex-col gap-3">
              <h3 className="font-semibold text-lg text-primary">FIFA Special Acrylic Models</h3>
              <div className="aspect-[9/16] w-full bg-card rounded-xl border border-border overflow-hidden shadow-lg">
@@ -125,7 +141,7 @@ export default function CreativePage() {
              </div>
              <p className="text-sm text-muted-foreground leading-relaxed">Showcased a special FIFA-themed collection of acrylic lamps through a fast-paced, engaging short designed to capture football fans' attention.</p>
           </div>
-          {/* রিল ৫ */}
+          {/* রিল 6 */}
           <div className="min-w-[280px] w-[75vw] md:min-w-[320px] snap-center flex flex-col gap-3">
              <h3 className="font-semibold text-lg text-primary">3D Moon Lamp Aesthetic</h3>
              <div className="aspect-[9/16] w-full bg-card rounded-xl border border-border overflow-hidden shadow-lg">
